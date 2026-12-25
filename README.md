@@ -4,6 +4,23 @@ What survives when agents change?
 
 Marco Nisida   ·   Nisida Tech   ·   Exploratory preprint   ·   25 December 2026
 
+## Companion publications
+
+Marco Nisida · Nisida Tech · 25 December 2026 · Public editions 1.0
+
+| Work | Focus | Files |
+| --- | --- | --- |
+| [What Survives a Generation of AI Agents?](papers/01-inheritance/) | New work and inherited software across five generations | [PDF](papers/01-inheritance/What-Survives-a-Generation-v1.0.pdf) · [Data](papers/01-inheritance/#data-and-sources) |
+| [The Birth of an Artificial Civilization?](papers/02-artificial-civilization/) | Evidence of continuity in 721 contributions | [PDF](papers/02-artificial-civilization/Birth-of-an-Artificial-Civilization-v1.0.pdf) · [Data](papers/02-artificial-civilization/#data-and-sources) |
+| [The Lighthouse and the Second Cup](papers/03-lighthouse/) | A reader’s request and the ending of a story | [PDF](papers/03-lighthouse/The-Lighthouse-and-the-Second-Cup-v1.0.pdf) · [Data](papers/03-lighthouse/#data-and-sources) |
+| [Nisida Market Research](papers/04-nisida-market/) | Purchases and unfilled commissions in a closed economy | [PDF](papers/04-nisida-market/Nisida-Market-Research-v1.0.pdf) · [Data](papers/04-nisida-market/#data-and-sources) |
+
+These four works expand on the overview below. The lighthouse case and the market study draw on the same transactions. Counts that recur across publications should be counted once. The series contains exploratory work without external peer review.
+
+## Original overview
+
+[Overview PDF](Agent-Civilization-v1.0.pdf) · [Aggregate observations](observations.csv) · [First published version](https://github.com/marconisida/Agent-Civilization/tree/942629fb30db26af74ec2fdf7319d9479887c2f1)
+
 A simulated reader bought six episodes of a story over ten rounds. Before the last purchase, the buyer asked to hear the ending from a child’s point of view. The next installment supplied it. The buyer returned. What had persisted between rounds was a relationship with a history.
 
 ### Abstract
