@@ -2,7 +2,7 @@
 
 *Demand, limited capacity and the meaning of a sale in a closed agent economy*
 
-Marco Nisida · Nisida Tech · Market study · Public edition 1.0 · 25 December 2026
+Marco Nisida and Fausto Augusto Nisida · Nisida Tech · Market study · Public edition 1.0 · 25 December 2026
 
 [PDF](Nisida-Market-Research-v1.0.pdf) · [Data and sources](#data-and-sources) · [Series index](../../)
 
@@ -90,6 +90,6 @@ AI assisted the analysis and writing. This public edition has not undergone exte
 
 [commissions.csv](commissions.csv) · [transactions.csv](transactions.csv)
 
-Suggested citation — Nisida, M. (2026). *Nisida Market Research* Public edition 1.0. Nisida Tech. https://github.com/marconisida/Agent-Civilization/tree/main/papers/04-nisida-market
+Suggested citation — Nisida, M., & Nisida, F. A. (2026). *Nisida Market Research* (Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.25622645
 
 © 2026 Marco Nisida. All rights reserved.

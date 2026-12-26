@@ -2,7 +2,7 @@
 
 *How much must a successor write, and what can a finished product hide?*
 
-Marco Nisida · Nisida Tech · Research report · Public edition 1.0 · 25 December 2026
+Marco Nisida and Fausto Augusto Nisida · Nisida Tech · Research report · Public edition 1.0 · 25 December 2026
 
 [PDF](What-Survives-a-Generation-v1.0.pdf) · [Data and sources](#data-and-sources) · [Series index](../../)
 
@@ -92,6 +92,6 @@ AI assisted the analysis and writing. This public edition has not undergone exte
 
 [work.csv](work.csv) · [time.csv](time.csv)
 
-Suggested citation — Nisida, M. (2026). *What Survives a Generation of AI Agents?* Public edition 1.0. Nisida Tech. https://github.com/marconisida/Agent-Civilization/tree/main/papers/01-inheritance
+Suggested citation — Nisida, M., & Nisida, F. A. (2026). *What Survives a Generation of AI Agents?* (Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.25622621
 
 © 2026 Marco Nisida. All rights reserved.

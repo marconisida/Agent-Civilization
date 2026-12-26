@@ -2,11 +2,11 @@
 
 What survives when agents change?
 
-Marco Nisida   ·   Nisida Tech   ·   Exploratory preprint   ·   25 December 2026
+Marco Nisida and Fausto Augusto Nisida · Nisida Tech   ·   Exploratory preprint   ·   25 December 2026
 
 ## Publication repositories
 
-Marco Nisida · Nisida Tech · 25 December 2026 · Public editions 1.0
+Marco Nisida and Fausto Augusto Nisida · Nisida Tech · 25 December 2026 · Public editions 1.0
 
 | Individual repository | Focus | Original files | Zenodo DOI (v1.0) |
 | --- | --- | --- | --- |
@@ -15,6 +15,8 @@ Marco Nisida · Nisida Tech · 25 December 2026 · Public editions 1.0
 | [The Birth of an Artificial Civilization?](https://github.com/marconisida/The-Birth-of-an-Artificial-Civilization) | Evidence of continuity in 721 contributions | [PDF](papers/02-artificial-civilization/Birth-of-an-Artificial-Civilization-v1.0.pdf) · [Data](papers/02-artificial-civilization/#data-and-sources) | [10.5281/zenodo.25622626](https://doi.org/10.5281/zenodo.25622626) |
 | [The Lighthouse and the Second Cup](https://github.com/marconisida/The-Lighthouse-and-the-Second-Cup) | A reader’s request and the ending of a story | [PDF](papers/03-lighthouse/The-Lighthouse-and-the-Second-Cup-v1.0.pdf) · [Data](papers/03-lighthouse/#data-and-sources) | [10.5281/zenodo.25622643](https://doi.org/10.5281/zenodo.25622643) |
 | [Nisida Market Research](https://github.com/marconisida/Nisida-Market-Research) | Purchases and unfilled commissions in a closed economy | [PDF](papers/04-nisida-market/Nisida-Market-Research-v1.0.pdf) · [Data](papers/04-nisida-market/#data-and-sources) | [10.5281/zenodo.25622645](https://doi.org/10.5281/zenodo.25622645) |
+
+Please cite both authors using the DOI for the paper you consulted. The original PDF files retain the bylines printed in the first edition.
 
 The four companion works expand on the overview below. The lighthouse case and the market study draw on the same transactions. Counts that recur across publications should be counted once. The series contains exploratory work without external peer review.
 
